@@ -42,30 +42,30 @@
                     Scretaria
             </div>
             <div class="card-footer">
-               <button>  <a href="index.php?action=perfil-Secretaria">Secretaria</a></button>
+               <button>  <a href="index.php?action=secretaria">Secretaria</a></button>
             </div>
         </div>
           <div class="card-uno">
             <div class="card-header">
-                    Doctor
+                 Consultorio
             </div>
             <div class="card-body">
-                   Doctor
+                Consultorio
             </div>
             <div class="card-footer">
-               <button>  <a href="index.php?action=perfil-Doctor"> Doctor</a></button>
+               <button>  <a href="index.php?action=consultorio"> Consultorio</a></button>
             </div>
         </div>
 
           <div class="card-uno">
             <div class="card-header">
-                   Paciente
+                  Doctores
             </div>
             <div class="card-body">
-                    Paciente
+                  Doctores
             </div>
             <div class="card-footer">
-               <button>  <a href="index.php?action=perfil-Paciente"> Paciente</a></button>
+               <button>  <a href="index.php?action=doctores">Doctores</a></button>
             </div>
         </div>
 

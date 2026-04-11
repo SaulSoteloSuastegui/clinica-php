@@ -19,6 +19,43 @@
     }
 
 </style>
+   <style>
+  
+    .cards-container{
+        display: flex;
+        justify-content: center;
+        gap: 20px;
+        align-items: stretch;
+    }
+    .card-uno{
+        background-color: white;
+        margin-top: 20px;
+        display: flex;
+        flex-direction: column;
+        width: 600px;
+        border-radius: 12px;
+        box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+
+    .card-header{
+        background-color: #f8f9fa;
+        border-bottom: 1px solid #dee2e6;
+        padding:10px;
+    }
+    .card-body{
+        padding: 10px;
+        flex:1;
+    }
+    .card-footer{
+        border-top:1px solid #dee2e6;
+        padding: 10px;
+        background-color: #f8f9fa;
+    }
+    table{
+        margin: 0 auto;
+    }
+
+</style>
 
 <body>
 
